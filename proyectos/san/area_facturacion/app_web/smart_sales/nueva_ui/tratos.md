@@ -35,6 +35,8 @@ El botón **Filtros** despliega estos campos (se aplican solos al escribir):
 
 ### La lista
 
+No aparecen los tratos internos de las [campañas comerciales](./campanias.md#qué-se-crea), que solo se ven en su campaña.
+
 Los tratos aparecen del más reciente al más antiguo, de 50 en 50 (**Cargar más** trae los siguientes), con el texto "Mostrando N de total" encima. Cada uno se muestra en su tarjeta (ver [Tratos abiertos](./hoy.md#tratos-abiertos) en la pantalla Hoy): título, etiqueta de origen (**MKT**, **FARMA** o **CAMPAÑA**), cliente y contacto, valor, estado y fecha. Al pulsar un trato se abre su detalle.
 
 El botón **+ Nuevo trato** abre el alta de trato.
@@ -45,14 +47,14 @@ El botón **+ Nuevo trato** abre el alta de trato.
 
 <!-- CAPTURA nuevo_trato.png: /ss/mi-trato/nuevo con título, cliente, contacto, tipo, valor y alguna familia añadida. -->
 
-Se abre con **+ Nuevo trato** en la lista, con la opción **Nuevo trato** del botón **+** de la barra inferior, o con **Crear trato** en una oportunidad recomendada de la ficha de un cliente (en ese caso vienen ya el cliente, el producto, el título y, si es un artículo, su precio como valor).
+Se abre con **+ Nuevo trato** en la lista, con la opción **Nuevo trato** del botón **+** de la barra inferior, o con **Crear trato** en una oportunidad recomendada de la ficha de un cliente, de una subfamilia o de uno de sus artículos (en ese caso vienen ya el cliente, el producto, el título y, si es un artículo, su precio para el cliente según su tarifa como valor; ver [Oportunidades recomendadas](./clientes.md#resumen)).
 
 | Campo                    | Qué es                                                                                                                                        |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Título**               | Obligatorio, hasta 100 caracteres.                                                                                                            |
 | **Cliente**              | El cliente del trato.                                                                                                                         |
 | **Contacto**             | Si hay cliente, uno de sus contactos; si no, cualquier contacto. Si no existe, se puede dar de alta con **Crear nuevo contacto** (ver abajo). |
-| **Tipo de trato**        | Obligatorio.                                                                                                                                  |
+| **Tipo de trato**        | Obligatorio. No se puede elegir el tipo interno de las campañas comerciales.                                                                  |
 | **Valor**                | El importe previsto del trato (no puede ser negativo).                                                                                        |
 | **Familias de producto** | Las familias que interesan al cliente; se añaden buscándolas y se quitan con la **×** de su etiqueta.                                         |
 
@@ -116,6 +118,8 @@ Si el trato estaba perdido, se muestra la causa debajo de los botones.
 - **Asociar pedido**: si el tipo de trato exige pedido y el trato aún no tiene presupuesto ni pedido, permite elegir un **pedido ya existente** del cliente. Al asociarlo, el trato queda ganado (y, si no tenía cliente, toma el del pedido).
 
 Para crear un presupuesto o un pedido el trato tiene que tener un agente asignado.
+
+Si el ERP no acepta el documento, no se crea y la ventana sigue abierta con el aviso **"No se ha podido crear el pedido"** (o el presupuesto) y el motivo que da el ERP; por ejemplo, en un cliente de la UE, si su NIF no está validado en el servicio europeo **VIES** de acuerdo con su régimen de IVA, o si no se ha podido consultar VIES. Se puede corregir lo que indique (en el ERP) y volver a intentarlo, o **Cancelar**.
 
 ### Tareas
 

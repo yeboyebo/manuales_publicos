@@ -72,9 +72,9 @@ Algunas pantallas no están en la barra inferior y se abren desde la pantalla Ho
 
 ## Ver los datos de otro agente
 
-Los supervisores ven en Hoy, Agenda, Tratos, Rendimiento, Objetivos y Campañas un campo **Agente**. Al elegir otro agente, la pantalla muestra los datos de ese agente en lugar de los propios.
+Los supervisores ven en Hoy, Tareas atrasadas, Agenda, Tratos, Rendimiento, Objetivos, Campañas y Nueva campaña un campo **Agente**. Al elegir otro agente, la pantalla muestra los datos de ese agente en lugar de los propios.
 
-- Podemos buscar el agente escribiendo parte de su nombre.
+- El campo es una **lista desplegable** con los agentes que el usuario puede ver (los de su equipo; todos, si es superusuario), por **orden alfabético**.
 - **El agente elegido se mantiene al cambiar de pantalla** durante toda la sesión. Es decir, si elegimos un agente en Hoy y luego vamos a Rendimiento, seguiremos viendo los datos de ese agente.
 - Para volver a nuestros propios datos, elegimos nuestro nombre en el mismo campo. Al cerrar la sesión y volver a entrar, se vuelve también al agente propio.
 

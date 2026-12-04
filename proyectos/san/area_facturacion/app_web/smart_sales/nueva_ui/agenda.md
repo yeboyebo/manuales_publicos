@@ -32,7 +32,7 @@ Las pestañas **Día**, **Semana** y **Mes** cambian el periodo que se muestra. 
 
 Encima de la lista hay una **tira con los siete días de la semana** (de lunes a domingo). El día de hoy aparece destacado y el día elegido, marcado. Al pulsar un día se abre la vista **Día** de ese día.
 
-Las tareas se agrupan por día y, dentro de cada día, por hora. Cada tarea se muestra con la misma tarjeta que en la pantalla Hoy (ver [Tareas de hoy](./hoy.md#tareas-de-hoy)): hora, cliente y contacto, título, tipo y estado (**Atrasada** o **En curso**). Al pulsarla se abre la tarea, desde donde se puede iniciar, completar o editar.
+Las tareas se agrupan por día y, dentro de cada día, por hora. Cada tarea se muestra con la misma tarjeta que en la pantalla Hoy (ver [Tareas de hoy](./hoy.md#tareas-de-hoy)): hora, icono del tipo, cliente y contacto, título y estado (**Atrasada** o **En curso**). Al pulsarla se abre la tarea, desde donde se puede iniciar, completar o editar.
 
 ### Mes
 

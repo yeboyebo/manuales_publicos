@@ -47,7 +47,7 @@ Debajo del mapa aparece una tarjeta con el cliente seleccionado:
 | **Ventas 12m**            | Lo facturado al cliente en los últimos 12 meses, con el mismo criterio que en la [ficha de cliente](./clientes.md#resumen).      |
 | **Última compra**         | La fecha de su último pedido.                                                                                                    |
 | **Distancia**             | La distancia **en línea recta** desde donde está el comercial hasta el cliente. Si el navegador no da la ubicación, aparece "—". |
-| **Oportunidades**         | Las subfamilias de productos más afines al cliente, con su nivel de afinidad.                                                    |
+| **Oportunidades**         | Las subfamilias de productos más afines al cliente (hasta 50, de la más a la menos afín), con su nivel de afinidad.              |
 
 Los botones **Ver cliente** abren su [ficha](./clientes.md#ficha-de-cliente) y **+ Visita** abre [Nueva tarea](./nueva_tarea.md) con el cliente ya elegido.
 
@@ -59,7 +59,7 @@ Para **deseleccionar** el cliente y cerrar la tarjeta, se pulsa la **×** de su 
 
 <!-- CAPTURA mapa_lista.png: recorte de la lista de clientes bajo el mapa, con el contador "N clientes" y el selector "Ordenar por". -->
 
-Debajo, la lista de los clientes encontrados, con el número total arriba ("N clientes"). Se muestran como máximo los **100 primeros**; si hay más, se indica y conviene acercar el mapa o ajustar los filtros.
+Debajo, la lista de los clientes encontrados, con el número total arriba ("N clientes"). Se muestran como máximo los **100 primeros** (en la lista y en el mapa: los más cercanos, o los más afines si se ordena por afinidad); si hay más, se indica y conviene acercar el mapa o ajustar los filtros.
 
 Cada cliente muestra su **ciudad** y su **distancia**, sus **ventas de 12 meses** (o, si no tiene, la fecha de su **última compra**), su **afinidad** y el botón **+ Visita**. Al pulsar el icono de la izquierda el cliente se selecciona en el mapa; al pulsar su nombre se abre su ficha.
 

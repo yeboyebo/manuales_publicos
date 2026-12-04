@@ -102,12 +102,12 @@ Los dos botones cambian el estado del trato. El que corresponde al estado actual
 - **Perdido** pide la **causa de la pérdida**. No se puede marcar como perdido un trato que ya tiene pedido o licencia.
 - El botón de ganar depende del tipo de trato:
 
-| Botón                   | Cuándo                                                 | Qué hace                                                                                                                                               |
-| ----------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Ganado**              | El tipo de trato no exige pedido, o es una tarea única | Marca el trato como ganado.                                                                                                                            |
-| **Aprobar presupuesto** | El tipo exige pedido y el trato tiene presupuesto      | Convierte el presupuesto en pedido, lo envía a la PDA y gana el trato.                                                                                 |
-| **Crear pedido**        | El tipo exige pedido y no hay presupuesto              | Abre la ventana del pedido (ver abajo); al crearlo, el trato queda ganado.                                                                             |
-| **Ganado** (farma)      | Tratos de farma                                        | Pide la **fecha de finalización del proceso** y la **fecha de caducidad** de la licencia, crea la licencia y gana el trato. Solo con permiso de farma. |
+| Botón                   | Cuándo                                                                          | Qué hace                                                                                                                                               |
+| ----------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Ganado**              | El tipo de trato no exige pedido, es una tarea única o el trato ya tiene pedido | Marca el trato como ganado.                                                                                                                            |
+| **Aprobar presupuesto** | El tipo exige pedido y el trato tiene presupuesto (sin pedido)                  | Convierte el presupuesto en pedido, lo envía a la PDA y gana el trato.                                                                                 |
+| **Crear pedido**        | El tipo exige pedido y el trato no tiene presupuesto ni pedido                  | Abre la ventana del pedido (ver abajo); al crearlo, el trato queda ganado.                                                                             |
+| **Ganado** (farma)      | Tratos de farma                                                                 | Pide la **fecha de finalización del proceso** y la **fecha de caducidad** de la licencia, crea la licencia y gana el trato. Solo con permiso de farma. |
 
 Si el trato estaba perdido, se muestra la causa debajo de los botones.
 
@@ -118,6 +118,8 @@ Si el trato estaba perdido, se muestra la causa debajo de los botones.
 - **Asociar pedido**: si el tipo de trato exige pedido y el trato aún no tiene presupuesto ni pedido, permite elegir un **pedido ya existente** del cliente. Al asociarlo, el trato queda ganado (y, si no tenía cliente, toma el del pedido).
 
 Para crear un presupuesto o un pedido el trato tiene que tener un agente asignado.
+
+Un trato solo puede tener **un pedido** (y un presupuesto). Si ya tiene uno, no se puede crear ni asociar otro: aparece el aviso **"El trato ya tiene el pedido …: un trato solo puede tener un pedido. Si necesitas otro, borra antes ese pedido en el ERP."** Por lo mismo, al **copiar** en el ERP un pedido o un presupuesto de un trato, la copia no queda asociada al trato.
 
 Si el ERP no acepta el documento, no se crea y la ventana sigue abierta con el aviso **"No se ha podido crear el pedido"** (o el presupuesto) y el motivo que da el ERP; por ejemplo, en un cliente de la UE, si su NIF no está validado en el servicio europeo **VIES** de acuerdo con su régimen de IVA, o si no se ha podido consultar VIES. Se puede corregir lo que indique (en el ERP) y volver a intentarlo, o **Cancelar**.
 

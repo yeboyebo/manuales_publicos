@@ -4,7 +4,7 @@
 
 Al pulsar una tarea (en Hoy, la Agenda, las tareas atrasadas, la ficha de un cliente o el detalle de un trato) se abre su pantalla. Desde ella se **inicia** la visita, se **completa** la tarea o se **edita**, y al terminar se pueden crear un presupuesto o un pedido y cerrar el trato.
 
-Arriba aparecen siempre el **cliente**/**contacto**, el **tipo**, la **fecha** y la **hora** de la tarea y, si es una visita en curso, desde qué hora.
+Arriba aparecen siempre el **cliente**/**contacto**, el **tipo**, la **fecha** y la **hora** de la tarea y, si está en curso, desde qué hora.
 
 ## Tarea pendiente
 
@@ -37,8 +37,10 @@ Para editar una visita ya iniciada, primero hay que [anular el inicio](#anular-e
 **Iniciar visita** registra la **hora de inicio** y la **ubicación** del comercial en ese momento (si el navegador da permiso para usarla), y la visita pasa a **En curso**.
 
 - Solo puede iniciar la visita el **comercial al que está asignada**; un supervisor que está viendo la agenda de otro agente no puede iniciarla por él.
-- Cada comercial solo puede tener **una visita en curso**. Si intenta iniciar otra, se le avisa de cuál tiene sin finalizar.
-- Si una visita iniciada no se finaliza el mismo día, se da por finalizada automáticamente al día siguiente.
+- Cada comercial solo puede tener **una tarea en curso**, sea una visita o una tarea creada con **Contactar** desde una [campaña](./campanias.md#contactar-a-un-cliente). Si intenta iniciar otra, se le avisa de cuál tiene sin finalizar.
+- Si una tarea iniciada no se finaliza el mismo día, se da por finalizada automáticamente al día siguiente. Si es una tarea de una campaña comercial, ese cierre automático **no** pasa al cliente a **Trabajados**: sigue en Recomendados para volver a contactarlo.
+
+Las tareas creadas con **Contactar** desde una campaña (llamada, email, WhatsApp o visita) no se inician aquí: se crean ya **en curso**.
 
 ## Visita en curso
 
@@ -53,6 +55,8 @@ Mientras la visita está en curso se ve:
 - **Nota**: lo que se quiera anotar de la visita, escrita o **dictada** con el micrófono (hasta 1.000 caracteres).
 
 El interlocutor y la nota se guardan al finalizar la visita.
+
+Una llamada, un email o un WhatsApp en curso (creados con **Contactar** desde una campaña) se ven igual, con **Finalizar** para completarlos.
 
 ### Anular el inicio
 
@@ -86,6 +90,8 @@ Si se ha elegido **Enviar presupuesto** o **Crear pedido**, se abre una ventana 
 
 Si el trato ya tenía ese presupuesto o pedido, no se vuelve a crear. **Cancelar** cierra la ventana sin crear el documento (la tarea ya está completada).
 
+Si el ERP no acepta el documento, no se crea y la ventana sigue abierta con el aviso **"No se ha podido crear el pedido"** (o el presupuesto) y el motivo que da el ERP; por ejemplo, en un cliente de la UE, si su NIF no está validado en el servicio europeo **VIES** de acuerdo con su régimen de IVA, o si no se ha podido consultar VIES. Se puede corregir lo que indique (en el ERP) y volver a intentarlo, o **Cancelar**.
+
 Crear el pedido **gana el trato**.
 
 ### Cerrar el trato
@@ -94,13 +100,13 @@ Crear el pedido **gana el trato**.
 
 <!-- CAPTURA tarea_cerrar_trato.png: la pregunta "Era la última tarea pendiente del trato… ¿Cómo ha terminado?" con los botones. -->
 
-Si la tarea era la **última pendiente** de un trato abierto, se pregunta **cómo ha terminado el trato**:
+Si la tarea era la **última pendiente** de un trato abierto, se pregunta **cómo ha terminado el trato** (salvo en las tareas de una campaña comercial: su trato se cierra solo al completar la tarea a mano y el cliente pasa a **Trabajados** de la campaña):
 
 - **Perdido**: hay que elegir la **causa de la pérdida** y pulsar **Marcar perdido**.
 - **Ganado**, **Aprobar presupuesto** o **Crear pedido**: el botón depende del tipo de trato, con las mismas reglas que en el detalle del trato:
-  - si el tipo de trato no exige pedido, o es una tarea única, el botón es **Ganado**;
-  - si exige pedido y el trato tiene presupuesto, **Aprobar presupuesto** (lo convierte en pedido y gana el trato);
-  - si exige pedido y no hay presupuesto, **Crear pedido** (abre la ventana del pedido);
+  - si el tipo de trato no exige pedido, es una tarea única o el trato ya tiene pedido, el botón es **Ganado**;
+  - si exige pedido y el trato tiene presupuesto (sin pedido), **Aprobar presupuesto** (lo convierte en pedido y gana el trato);
+  - si exige pedido y no hay presupuesto ni pedido, **Crear pedido** (abre la ventana del pedido);
   - en los tratos de **farma**, ganar lleva al detalle del trato para completar los datos de la licencia.
 - **Dejar el trato abierto**: no cambia el trato.
 

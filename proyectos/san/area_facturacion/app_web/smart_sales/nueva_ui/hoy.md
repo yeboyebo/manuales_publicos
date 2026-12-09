@@ -115,8 +115,9 @@ Las tareas **pendientes** de hoy, ordenadas por hora. Solo aparecen las de trato
 Cada tarea se muestra en una tarjeta con:
 
 - la **hora** (o "—" si no tiene);
+- un **icono con el tipo** de tarea, cada uno con su color: calendario en **rosa** para las visitas, teléfono en **azul** para las llamadas, sobre en **violeta** para los emails y el de WhatsApp en **verde**. Al pasar el ratón por encima se ve el nombre del tipo;
 - el **cliente y el contacto**, y debajo el título de la tarea;
-- una etiqueta con el **tipo** (Visita, Llamada, Email o Whatsapp) y, si corresponde, otra con el **estado**: **Atrasada** (en rojo, si su hora ya ha pasado) o **En curso** (en naranja, si es una visita ya iniciada).
+- si corresponde, una etiqueta con el **estado**: **Atrasada** (en rojo, si su hora ya ha pasado) o **En curso** (en naranja, si es una visita ya iniciada o una tarea creada con **Contactar** desde una campaña).
 
 Al pulsar una tarea se abre su ficha, desde donde se puede iniciar la visita, completar la tarea o **editarla** (cambiar el título, el tipo, la fecha y la hora, el motivo, el producto o la nota) mientras esté pendiente.
 

@@ -41,13 +41,19 @@ Cinco accesos directos con icono: **Llamar** y **WhatsApp** (al teléfono del cl
 | Dato                | Qué expresa                                                                                                                                                                                                               |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Ventas 12 meses** | Lo facturado al cliente en los últimos 12 meses (por cualquier agente), solo de las familias de productos que cuentan para la previsión. Solo se muestra si el cliente es de uno de los agentes que el usuario puede ver. |
-| **Tratos abiertos** | Número de tratos abiertos con el cliente.                                                                                                                                                                                 |
+| **Tratos abiertos** | Número de tratos abiertos con el cliente (sin contar los tratos internos de las campañas comerciales).                                                                                                                    |
 | **Última visita**   | Fecha de la última visita completada con el cliente, de cualquier comercial (también las de incidencias).                                                                                                                 |
 | **Última compra**   | Fecha del último pedido del cliente.                                                                                                                                                                                      |
 
 Si el cliente **no tiene ninguna tarea futura**, aparece el aviso **"Sin próxima acción"** con el botón **+ Tarea**.
 
-**Oportunidades recomendadas**: las subfamilias de productos que el modelo de recomendación considera más afines al cliente, con su nivel de afinidad. El botón **Crear trato** abre el [alta de trato](./tratos.md#nuevo-trato) con el cliente y esa subfamilia ya elegidos.
+**Oportunidades recomendadas**: las subfamilias de productos que el modelo de recomendación considera más afines al cliente (hasta 50, de la más a la menos afín), con su nivel de afinidad.
+
+- Al **pulsar el nombre de una subfamilia** se despliegan sus **artículos recomendados** (entre paréntesis, cuántos tiene), con su descripción y su referencia, **de más a menos recomendado** según el modelo de recomendación. Se ven los 10 primeros; si hay más, **Ver todos** muestra el resto.
+- **Crear trato** en la subfamilia abre el [alta de trato](./tratos.md#nuevo-trato) con el cliente y esa subfamilia ya elegidos (el valor queda a 0, porque una subfamilia no tiene precio).
+- **Crear trato** en un artículo abre el alta con el cliente y ese artículo ya elegidos, con su descripción como título, su familia y, como valor, **su precio para el cliente**: el de la tarifa del cliente (la de su grupo de clientes) o, si no tiene tarifa o el artículo no está en ella, el PVP del artículo. Es el mismo precio que pondría el ERP en un pedido.
+
+<!-- CAPTURA ficha_cliente_oportunidades.png: ficha de un cliente con recomendaciones por artículo (p. ej. 674512), con una subfamilia desplegada mostrando sus artículos. -->
 
 #### Cliente activo
 
@@ -63,7 +69,7 @@ Los tratos del cliente, de cualquier estado, con la [tarjeta de trato](./tratos.
 
 ### Documentos
 
-Los últimos **presupuestos**, **pedidos** y **facturas** del cliente (hasta 20 de cada), con su código, fecha e importe total. Los presupuestos tienen además un botón **PDF** para abrirlos.
+Los últimos **presupuestos**, **pedidos** y **facturas** del cliente (hasta 20 de cada), con su código, fecha e importe total. En los presupuestos y los pedidos, al pulsar el **código** se abre su ficha (por ejemplo, para añadir líneas o revisarlo). Los presupuestos tienen además un botón **PDF** para abrirlos.
 
 ## Ficha de contacto
 

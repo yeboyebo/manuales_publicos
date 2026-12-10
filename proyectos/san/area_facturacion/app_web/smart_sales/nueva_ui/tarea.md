@@ -106,7 +106,7 @@ Si la tarea era la **última pendiente** de un trato abierto, se pregunta **cóm
 - **Perdido**: hay que elegir la **causa de la pérdida** y pulsar **Marcar perdido**.
 - **Ganado**, **Aprobar presupuesto** o **Crear pedido**: el botón depende del tipo de trato, con las mismas reglas que en el detalle del trato:
   - si el tipo de trato no exige pedido, es una tarea única o el trato ya tiene pedido, el botón es **Ganado**;
-  - si exige pedido y el trato tiene presupuesto (sin pedido), **Aprobar presupuesto** (lo convierte en pedido y gana el trato);
+  - si exige pedido y el trato tiene presupuesto (sin pedido), **Aprobar presupuesto** (lo convierte en pedido y gana el trato; un presupuesto sin líneas no se puede aprobar);
   - si exige pedido y no hay presupuesto ni pedido, **Crear pedido** (abre la ventana del pedido);
   - en los tratos de **farma**, ganar lleva al detalle del trato para completar los datos de la licencia.
 - **Dejar el trato abierto**: no cambia el trato.

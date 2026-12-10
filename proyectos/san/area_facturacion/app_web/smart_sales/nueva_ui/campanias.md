@@ -147,7 +147,7 @@ Las opciones de **Acciones** dependen del cliente:
 Como en un trato normal, si el cliente tiene presupuesto el pedido solo se genera al aprobarlo: no se puede crear ni asociar otro.
 
 - **Crear presupuesto** y **Crear pedido**: abren la misma ventana que al finalizar la tarea (dirección de envío, origen de salida si es de Canarias y evento). El documento se crea vinculado a la campaña y se abre para añadir las líneas. Si el cliente estaba como **No interesado**, pasa a **Interesado**.
-- **Aprobar presupuesto**: lo aprueba, como en la ficha del trato. Se genera el pedido, vinculado a la campaña, y el cliente pasa a tener **Ver pedido**.
+- **Aprobar presupuesto**: lo aprueba, como en la ficha del trato. Se genera el pedido, vinculado a la campaña, se envía a la PDA y el cliente pasa a tener **Ver pedido**. Como el pedido enviado ya no se puede editar, un presupuesto **sin líneas** no se puede aprobar: hay que añadírselas antes.
 - **Asociar pedido**: elige un pedido ya hecho del cliente. Aparecen los posteriores al contacto, del periodo de la campaña y que no están vinculados a otro trato. Los que llevan algún artículo de la campaña salen primero y marcados ("con artículos de la campaña"). Si no hay ninguno, se indica y se ofrece **Crear pedido nuevo**.
 
 Si el presupuesto se aprueba en el ERP, el pedido que genera puede quedar sin vincular al trato: en ese caso no cuenta en la campaña y, como el cliente ya tiene presupuesto, no se puede asociar desde aquí.

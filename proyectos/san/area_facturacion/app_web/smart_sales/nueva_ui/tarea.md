@@ -75,6 +75,7 @@ Una llamada, un email o un WhatsApp en curso (creados con **Contactar** desde un
 | **Hora de fin**             | Obligatoria. Por defecto, la hora actual.                                                                                                     |
 | **Interlocutor** y **Nota** | Como en la visita en curso.                                                                                                                   |
 | **Siguiente paso**          | Solo si la tarea tiene trato: **Ninguno**, **Enviar presupuesto** o **Crear pedido**.                                                         |
+| **¿El cliente está interesado?** | Solo en la tarea de una [campaña comercial](./campanias.md#resultado-de-cada-cliente) creada con **Contactar**: **Interesado** o **No interesado**. Obligatorio, salvo si el siguiente paso es Enviar presupuesto o Crear pedido. |
 | **Generar siguiente tarea** | Al terminar, abre una nueva tarea para el mismo cliente (y el mismo trato si sigue abierto). En un trato sin cliente, la nueva tarea es del mismo trato, siempre que siga abierto. No aparece si el siguiente paso es Crear pedido. |
 
 **Guardar y cerrar** completa la tarea y registra la ubicación de fin. **Volver** regresa a la visita en curso sin completarla.
@@ -100,12 +101,12 @@ Crear el pedido **gana el trato**.
 
 <!-- CAPTURA tarea_cerrar_trato.png: la pregunta "Era la última tarea pendiente del trato… ¿Cómo ha terminado?" con los botones. -->
 
-Si la tarea era la **última pendiente** de un trato abierto, se pregunta **cómo ha terminado el trato** (salvo en las tareas de una campaña comercial: su trato se cierra solo al completar la tarea a mano y el cliente pasa a **Trabajados** de la campaña):
+Si la tarea era la **última pendiente** de un trato abierto, se pregunta **cómo ha terminado el trato** (salvo en las tareas de una campaña comercial: su trato se cierra solo al completar la tarea a mano, según lo indicado en **¿El cliente está interesado?**, y el cliente pasa a **Trabajados** de la campaña):
 
 - **Perdido**: hay que elegir la **causa de la pérdida** y pulsar **Marcar perdido**.
 - **Ganado**, **Aprobar presupuesto** o **Crear pedido**: el botón depende del tipo de trato, con las mismas reglas que en el detalle del trato:
   - si el tipo de trato no exige pedido, es una tarea única o el trato ya tiene pedido, el botón es **Ganado**;
-  - si exige pedido y el trato tiene presupuesto (sin pedido), **Aprobar presupuesto** (lo convierte en pedido y gana el trato);
+  - si exige pedido y el trato tiene presupuesto (sin pedido), **Aprobar presupuesto** (lo convierte en pedido y gana el trato; un presupuesto sin líneas no se puede aprobar);
   - si exige pedido y no hay presupuesto ni pedido, **Crear pedido** (abre la ventana del pedido);
   - en los tratos de **farma**, ganar lleva al detalle del trato para completar los datos de la licencia.
 - **Dejar el trato abierto**: no cambia el trato.

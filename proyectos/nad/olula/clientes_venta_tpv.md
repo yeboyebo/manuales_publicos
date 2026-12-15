@@ -50,6 +50,9 @@ Solo se puede cambiar el cliente mientras la venta está abierta, es decir, mien
 * Se abre el formulario *Cambiar cliente*.
     ![Cambiar cliente](./img/cambiarCliente.png)
 
+* Para cambiar el nombre de cliente únicamente pero que siga siendo una Factura simplificada:
+    * Con la opción Factura simplificada seleccionada, establecemos en el campo de texto *Nombre del cliente* el nombre que queramos poner y pulsarmos Guardar. En la lista de ventas aparecerá con ese nombre aunque seguirá siendo una Factura simplificada.
+    
 * Para asignar un cliente registrado:
     * Si el formulario muestra *Factura simplificada*, pulsamos el botón *Registrado*.
     * En el campo *Cliente* escribimos parte del nombre y lo seleccionamos de la lista.
